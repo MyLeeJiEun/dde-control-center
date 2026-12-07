@@ -141,6 +141,7 @@ void DisplayWorker::initTreeland()
 
     m_treelandOutputMgr = new WQt::TreeLandOutputManager(this);
     connect(m_treelandOutputMgr, &WQt::TreeLandOutputManager::activeChanged, this, &DisplayWorker::onTreeLandOutputManagerActive);
+    connect(m_treelandOutputMgr, &WQt::TreeLandOutputManager::primaryOutputChanged, this, &DisplayWorker::updatePrimaryOutput);
 
     m_uuidHeadMgr = new WQt::TreelandOutputUuidHead(this);
     connect(m_uuidHeadMgr, &WQt::TreelandOutputUuidHead::uuidChanged, this, &DisplayWorker::onUuidChanged);
@@ -177,9 +178,6 @@ void DisplayWorker::active()
         //                               "Display",
         //                               "AllowEnableMultiScaleRatio",
         //                               false));
-
-        QDBusPendingCallWatcher *scalewatcher = new QDBusPendingCallWatcher(m_displayInter->GetScaleFactor(), this);
-        connect(scalewatcher, &QDBusPendingCallWatcher::finished, this, &DisplayWorker::onGetScaleFinished);
 
         QDBusPendingCallWatcher *screenscaleswatcher = new QDBusPendingCallWatcher(m_displayInter->GetScreenScaleFactors(), this);
         connect(screenscaleswatcher, &QDBusPendingCallWatcher::finished, this, &DisplayWorker::onGetScreenScalesFinished);
@@ -376,6 +374,10 @@ void DisplayWorker::onMonitorListChanged(const QList<QDBusObjectPath> &mons)
     for (const auto &op : ops)
         if (!pathList.contains(op))
             monitorRemoved(op);
+
+    // 切换显示器后读取缩放配置，生效方式仍由原有 XSettings 服务处理。
+    QDBusPendingCallWatcher *scalewatcher = new QDBusPendingCallWatcher(m_displayInter->GetScaleFactor(), this);
+    connect(scalewatcher, &QDBusPendingCallWatcher::finished, this, &DisplayWorker::onGetScaleFinished);
 }
 
 void DisplayWorker::onWlMonitorListChanged()
@@ -722,15 +724,13 @@ void DisplayWorker::onWlOutputManagerDone()
     onWlMonitorListChanged();
 
     updateTreelandDisplayMode();
-    if (m_treelandOutputMgr) {
+    updatePrimaryOutput();
+}
+
+void DisplayWorker::updatePrimaryOutput()
+{
+    if (m_treelandOutputMgr)
         m_model->setPrimary(uuidToMonitorName(m_treelandOutputMgr->mPrimaryOutput));
-        connect(m_treelandOutputMgr,
-                &WQt::TreeLandOutputManager::primaryOutputChanged,
-                this,
-                [this](const QString &uuid) {
-                    m_model->setPrimary(uuidToMonitorName(uuid));
-                });
-    }
 }
 
 uint32_t DisplayWorker::toColorTemp(int pos)
@@ -1553,6 +1553,8 @@ void DisplayWorker::updateControl()
 void DisplayWorker::onUuidChanged()
 {
     updateControl();
+    // The initial primary output can arrive before the head UUIDs.
+    updatePrimaryOutput();
 
     if (!m_pendingPrimaryName.isEmpty())
         setPrimary(m_pendingPrimaryName);

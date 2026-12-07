@@ -2060,6 +2060,17 @@ Zaloguj się do %1 ID, aby uzyskać dodatkowe funkcje Przeglądarki, sklepu App 
         <source>App icons are always grouped on the taskbar in Fashion Mode.</source>
         <translation>Ikony aplikacji są zawsze pogrupowane na pasku zadań w trybie modnym.</translation>
     </message>
+    <message>
+        <source>Fashion Mode</source>
+        <translation>Tryb modny</translation>
+    </message>
+</context>
+<context>
+    <name>DomainPasswordErrorDialog</name>
+    <message>
+        <source>Confirm</source>
+        <translation>Potwierdź</translation>
+    </message>
 </context>
 <context>
     <name>FileAndFolder</name>
@@ -2180,6 +2191,14 @@ Zaloguj się do %1 ID, aby uzyskać dodatkowe funkcje Przeglądarki, sklepu App 
     <message>
         <source>Decrease screen brightness on power saver</source>
         <translation>Zmniejsz jasność ekranu w trybie oszczędzania energii</translation>
+    </message>
+    <message>
+        <source>Device idle power saving</source>
+        <translation>Oszczędzanie energii urządzeń w trybie bezczynności</translation>
+    </message>
+    <message>
+        <source>Reduce power consumption of some idle USB, PCIe, and SATA storage devices when running on battery to extend battery life. May affect device responsiveness or stability.</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -3702,6 +3721,10 @@ Zaloguj się do %1 ID, aby uzyskać dodatkowe funkcje Przeglądarki, sklepu App 
     <message>
         <source>Use 24-hour format</source>
         <translation>Użyj formatu 24-godzinnego</translation>
+    </message>
+    <message>
+        <source>Show seconds in the dock clock</source>
+        <translation>Wyświetlaj sekundy na zegarze w doku</translation>
     </message>
     <message>
         <source>system time zone</source>

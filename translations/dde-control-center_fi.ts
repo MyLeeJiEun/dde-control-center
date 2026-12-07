@@ -2053,6 +2053,17 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
         <source>App icons are always grouped on the taskbar in Fashion Mode.</source>
         <translation>Sovellusten kuvakkeet tehtäväpalkissa ovat aina ryhmiteltynä Muototilassa.</translation>
     </message>
+    <message>
+        <source>Fashion Mode</source>
+        <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>DomainPasswordErrorDialog</name>
+    <message>
+        <source>Confirm</source>
+        <translation type="unfinished"/>
+    </message>
 </context>
 <context>
     <name>FileAndFolder</name>
@@ -2173,6 +2184,14 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     <message>
         <source>Decrease screen brightness on power saver</source>
         <translation>Vähennä näytön kirkkautta virransäästössä</translation>
+    </message>
+    <message>
+        <source>Device idle power saving</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Reduce power consumption of some idle USB, PCIe, and SATA storage devices when running on battery to extend battery life. May affect device responsiveness or stability.</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -3695,6 +3714,10 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     <message>
         <source>Use 24-hour format</source>
         <translation>Käytä 24h kelloa</translation>
+    </message>
+    <message>
+        <source>Show seconds in the dock clock</source>
+        <translation type="unfinished"/>
     </message>
     <message>
         <source>system time zone</source>

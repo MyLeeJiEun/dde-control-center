@@ -16,6 +16,7 @@ DccObject {
     property bool autoLoginChecked: true
     property bool nopasswdLoginChecked: true
     property bool noQuickLoginChecked: true
+    property bool isDomainUser: false
 
     Component.onCompleted: {
         updateLoginSettings()
@@ -26,9 +27,19 @@ DccObject {
     }
     
     function updateLoginSettings() {
+        settings.isDomainUser = dccData.isDomainUser(settings.userId)
         settings.autoLoginChecked = dccData.autoLogin(settings.userId)
         settings.nopasswdLoginChecked = dccData.nopasswdLogin(settings.userId)
         settings.noQuickLoginChecked = dccData.quickLogin(settings.userId)
+    }
+
+    Connections {
+        target: dccData
+        // 域判断依赖用户组，组信息晚到时需重新计算，避免偶现未屏蔽
+        function onGroupsChanged(userId) {
+            if (userId === settings.userId)
+                settings.isDomainUser = dccData.isDomainUser(userId)
+        }
     }
 
     FontMetrics {
@@ -190,14 +201,34 @@ DccObject {
                     anchors.leftMargin: 10
                     anchors.right: parent.right
                     anchors.verticalCenter: item.verticalCenter
-                    Text {
-                        text: dccData.userName(settings.userId)
-                        font.pointSize: 16
-                        font.bold: true
-                        color: palette.text
-                        elide: Text.ElideRight
-                        maximumLineCount: 1
-                        Layout.maximumWidth: Math.max(0, item.width - control.width - 10)
+                    RowLayout {
+                        id: accountNameRow
+                        Layout.fillWidth: true
+                        spacing: 4
+
+                        Text {
+                            Layout.maximumWidth: Math.max(0, accountNameRow.width
+                                                          - (remoteIcon.visible ? remoteIcon.implicitWidth + accountNameRow.spacing : 0))
+                            text: dccData.userName(settings.userId)
+                            font.pointSize: 16
+                            font.bold: true
+                            color: palette.text
+                            elide: Text.ElideRight
+                            maximumLineCount: 1
+                        }
+
+                        DciIcon {
+                            id: remoteIcon
+                            visible: dccData.remoteUserIds.includes(settings.userId)
+                            name: "dcc_remote_login"
+                            sourceSize: Qt.size(16, 16)
+                            fallbackToQIcon: true
+                            theme: DTK.themeType
+                        }
+
+                        Item {
+                            Layout.fillWidth: true
+                        }
                     }
                     Text {
                         id: userTypeName
@@ -684,7 +715,8 @@ DccObject {
         weight: 30
         pageType: DccObject.Item
         page: DccGroupView {}
-        visible: autoLongin.visible || noPassword.visible || quickLogin.visible
+        // 域账户整组隐藏（对齐旧版 accountsdetailwidget 的 !isDomainUser 行为）
+        visible: !settings.isDomainUser && (autoLongin.visible || noPassword.visible || quickLogin.visible)
 
         DccObject {
             accessibleId: "AccountsEditor_4"
@@ -696,7 +728,7 @@ DccObject {
             weight: 20
             pageType: DccObject.Editor
             visible: dccData.isQuickLoginVisible && !DccApp.isTreeland()
-            enabled: dccData.currentUserId() === settings.userId
+            enabled: dccData.currentUserId() === settings.userId && dccData.loginSettingsEnabled
             page: Switch {
                 Accessible.id: "AccountSettings_Switch"
                 checked: settings.noQuickLoginChecked
@@ -719,7 +751,7 @@ DccObject {
             weight: 10
             pageType: DccObject.Editor
             visible: dccData.isAutoLoginVisable()
-            enabled: dccData.currentUserId() === settings.userId
+            enabled: dccData.currentUserId() === settings.userId && dccData.loginSettingsEnabled
             page: Switch {
                 Accessible.id: "AccountSettings_Switch_2"
                 checked: settings.autoLoginChecked
@@ -765,7 +797,7 @@ DccObject {
             weight: 30
             pageType: DccObject.Editor
             visible: dccData.isNoPassWordLoginVisable()
-            enabled: dccData.currentUserId() === settings.userId
+            enabled: dccData.currentUserId() === settings.userId && dccData.loginSettingsEnabled
             page: Switch {
                 Accessible.id: "AccountSettings_Switch_3"
                 checked: settings.nopasswdLoginChecked

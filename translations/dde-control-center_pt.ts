@@ -817,7 +817,7 @@ A UnionTech Software Technology Co., Ltd. está empenhada em investigar e melhor
     </message>
     <message>
         <source>Camera is not enabled</source>
-        <translation type="unfinished"/>
+        <translation>A câmara não está ativada</translation>
     </message>
 </context>
 <context>
@@ -948,23 +948,23 @@ A UnionTech Software Technology Co., Ltd. está empenhada em investigar e melhor
     <name>CommonInfo</name>
     <message>
         <source>Boot Menu</source>
-        <translation type="unfinished"/>
+        <translation>Menu de arranque</translation>
     </message>
     <message>
         <source>Manage your boot menu</source>
-        <translation type="unfinished"/>
+        <translation>Gerir o menu de arranque</translation>
     </message>
     <message>
         <source>Developer Options</source>
-        <translation type="unfinished"/>
+        <translation>Opções de programador</translation>
     </message>
     <message>
         <source>Developer root permission management</source>
-        <translation type="unfinished"/>
+        <translation>Gestão das permissões de root para programadores</translation>
     </message>
     <message>
         <source>Developer debugging options</source>
-        <translation type="unfinished"/>
+        <translation>Opções de depuração do programador</translation>
     </message>
 </context>
 <context>
@@ -1203,11 +1203,11 @@ A UnionTech Software Technology Co., Ltd. está empenhada em investigar e melhor
     </message>
     <message>
         <source>Language and region</source>
-        <translation type="unfinished"/>
+        <translation>Idioma e região</translation>
     </message>
     <message>
         <source>System language, regional formats</source>
-        <translation type="unfinished"/>
+        <translation>Idioma do sistema, formatos regionais</translation>
     </message>
 </context>
 <context>
@@ -2060,7 +2060,18 @@ Inicie sessão na ID %1 para aceder a funcionalidades e serviços personalizados
     </message>
     <message>
         <source>App icons are always grouped on the taskbar in Fashion Mode.</source>
+        <translation>No Modo Elegante, os ícones das aplicações estão sempre agrupados na barra de tarefas.</translation>
+    </message>
+    <message>
+        <source>Fashion Mode</source>
         <translation type="unfinished"/>
+    </message>
+</context>
+<context>
+    <name>DomainPasswordErrorDialog</name>
+    <message>
+        <source>Confirm</source>
+        <translation>Confirmar</translation>
     </message>
 </context>
 <context>
@@ -2183,20 +2194,28 @@ Inicie sessão na ID %1 para aceder a funcionalidades e serviços personalizados
         <source>Decrease screen brightness on power saver</source>
         <translation>Diminuir brilho do ecrã em poupança de energia</translation>
     </message>
+    <message>
+        <source>Device idle power saving</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Reduce power consumption of some idle USB, PCIe, and SATA storage devices when running on battery to extend battery life. May affect device responsiveness or stability.</source>
+        <translation type="unfinished"/>
+    </message>
 </context>
 <context>
     <name>GroupObject</name>
     <message>
         <source>System</source>
-        <translation type="unfinished"/>
+        <translation>Sistema</translation>
     </message>
     <message>
         <source>Common settings</source>
-        <translation type="unfinished"/>
+        <translation>Definições comuns</translation>
     </message>
     <message>
         <source>Bluetooth and Devices</source>
-        <translation type="unfinished"/>
+        <translation>Bluetooth e dispositivos</translation>
     </message>
 </context>
 <context>
@@ -2363,7 +2382,7 @@ Inicie sessão na ID %1 para aceder a funcionalidades e serviços personalizados
     <name>LogoModule</name>
     <message>
         <source>Copyright© 2011-%1 Deepin Technology</source>
-        <translation type="unfinished"/>
+        <translation>Direitos de autor© 2011-%1 Comunidade Deepin</translation>
     </message>
     <message>
         <source>Copyright© 2019-%1 UnionTech Software Technology Co., LTD</source>
@@ -3621,43 +3640,43 @@ Inicie sessão na ID %1 para aceder a funcionalidades e serviços personalizados
     </message>
     <message>
         <source>About This PC</source>
-        <translation type="unfinished"/>
+        <translation>Acerca deste PC</translation>
     </message>
     <message>
         <source>System version, device information</source>
-        <translation type="unfinished"/>
+        <translation>Versão do sistema, informação do dispositivo</translation>
     </message>
     <message>
         <source>Open Source Software Notice</source>
-        <translation type="unfinished"/>
+        <translation>Aviso sobre software de código aberto</translation>
     </message>
     <message>
         <source>View the notice of open source software</source>
-        <translation type="unfinished"/>
+        <translation>Ver o aviso sobre software de código aberto</translation>
     </message>
     <message>
         <source>User Experience Program</source>
-        <translation type="unfinished"/>
+        <translation>Programa de experiência do utilizador</translation>
     </message>
     <message>
         <source>Join the user experience program to help improve the product</source>
-        <translation type="unfinished"/>
+        <translation>Junte-se ao programa de experiência do utilizador para ajudar a melhorar o produto</translation>
     </message>
     <message>
         <source>End User License Agreement</source>
-        <translation type="unfinished"/>
+        <translation>Acordo de licença de utilizador final</translation>
     </message>
     <message>
         <source>View the end  user license agreement</source>
-        <translation type="unfinished"/>
+        <translation>Ver o acordo de licença de utilizador final</translation>
     </message>
     <message>
         <source>Privacy Policy</source>
-        <translation type="unfinished"/>
+        <translation>Política de privacidade</translation>
     </message>
     <message>
         <source>View information about privacy policy</source>
-        <translation type="unfinished"/>
+        <translation>Ver informação sobre política de privacidade</translation>
     </message>
 </context>
 <context>
@@ -3704,6 +3723,10 @@ Inicie sessão na ID %1 para aceder a funcionalidades e serviços personalizados
     <message>
         <source>Use 24-hour format</source>
         <translation>Usar formato de 24-horas</translation>
+    </message>
+    <message>
+        <source>Show seconds in the dock clock</source>
+        <translation>Mostrar os segundos no relógio da doca</translation>
     </message>
     <message>
         <source>system time zone</source>
@@ -3822,7 +3845,7 @@ Inicie sessão na ID %1 para aceder a funcionalidades e serviços personalizados
     </message>
     <message>
         <source>Edge Touch Gestures</source>
-        <translation type="unfinished"/>
+        <translation>Gestos de toque nas margens</translation>
     </message>
     <message>
         <source>Three-finger gestures</source>

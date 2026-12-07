@@ -800,7 +800,7 @@ UnionTech Software Technology Co., Ltd. is committed to research and improve the
     </message>
     <message>
         <source>Camera is not enabled</source>
-        <translation type="unfinished"/>
+        <translation>Kamera nicht angeschaltet</translation>
     </message>
 </context>
 <context>
@@ -931,23 +931,23 @@ UnionTech Software Technology Co., Ltd. is committed to research and improve the
     <name>CommonInfo</name>
     <message>
         <source>Boot Menu</source>
-        <translation type="unfinished"/>
+        <translation>Systemstartmenü</translation>
     </message>
     <message>
         <source>Manage your boot menu</source>
-        <translation type="unfinished"/>
+        <translation>Verwalten Sie Ihr Systemstartmenü</translation>
     </message>
     <message>
         <source>Developer Options</source>
-        <translation type="unfinished"/>
+        <translation>Entwickleroptionen</translation>
     </message>
     <message>
         <source>Developer root permission management</source>
-        <translation type="unfinished"/>
+        <translation>Entwickler-Root-Rechteverwaltung </translation>
     </message>
     <message>
         <source>Developer debugging options</source>
-        <translation type="unfinished"/>
+        <translation>Entwickler-Debugging-Optionen</translation>
     </message>
 </context>
 <context>
@@ -1186,11 +1186,11 @@ UnionTech Software Technology Co., Ltd. is committed to research and improve the
     </message>
     <message>
         <source>Language and region</source>
-        <translation type="unfinished"/>
+        <translation>Sprache und Region</translation>
     </message>
     <message>
         <source>System language, regional formats</source>
-        <translation type="unfinished"/>
+        <translation>Systemsprache und Regionalformate</translation>
     </message>
 </context>
 <context>
@@ -1361,11 +1361,11 @@ UnionTech Software Technology Co., Ltd. is committed to research and improve the
     </message>
     <message>
         <source>Reset your local password via %1 ID in case you forget it.</source>
-        <translation type="unfinished"/>
+        <translation>Lokales Passwort über %1-ID zurücksetzen, für den Fall, dass Sie es vergessen.</translation>
     </message>
     <message>
         <source>To use the above features, please go to Control Center - Accounts and turn on the corresponding options.</source>
-        <translation type="unfinished"/>
+        <translation>Um obige Möglichkeiten nutzen zu können, rufen Sie bitte Kontrollzentrum – Konten auf und schalten die entsprechenden Möglichkeiten dazu.</translation>
     </message>
 </context>
 <context>
@@ -1419,7 +1419,7 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Are you sure you want to clear your system settings and personal data saved in the cloud?</source>
-        <translation type="unfinished"/>
+        <translation>Sind Sie sicher, dass Sie die in der Cloud gespeicherten Systemeinstellungen und persönlichen Daten löschen möchten?</translation>
     </message>
     <message>
         <source>Once the data is cleared, it cannot be recovered!</source>
@@ -1647,11 +1647,11 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>System logging level</source>
-        <translation type="unfinished"/>
+        <translation>Ebene der Systemprotokollierung</translation>
     </message>
     <message>
         <source>Changing the options results in more detailed logging that may degrade system performance and/or take up more storage space.</source>
-        <translation type="unfinished"/>
+        <translation>Ein Ändern der Optionen bewirkt eine detailliertere Protokollierung und kann ihr System verlangsamen und/oder den Speicerbedarf erhöhen.</translation>
     </message>
     <message>
         <source>Off</source>
@@ -1663,15 +1663,15 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Changing the option may take up to a minute to process, after receiving a successful setting prompt, please reboot the device to take effect.</source>
-        <translation type="unfinished"/>
+        <translation>Das Einrichten der Änderung der Option kann bis zu einer Minute dauern, nach der Meldung des Erfolgs starten Sie bitte ihren Rechner neu um die Änderungen einzurichten.</translation>
     </message>
     <message>
         <source>To install and run unsigned apps, please go to &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Security Center&apos;&gt; Security Center &lt;/a&gt; to change the settings.</source>
-        <translation type="unfinished"/>
+        <translation>Um unsignierte Apps installieren und starten zu können, rufen Sie bitte das  &lt;a style=&apos;text-decoration: none;&apos; href=&apos;Security Center&apos;&gt; Sicherheits-Center &lt;/a&gt; auf, um die Einstellungen dementsprechend ändern zu können.</translation>
     </message>
     <message>
         <source>To install and run unsigned apps, please go to Security Center to change the settings.</source>
-        <translation type="unfinished"/>
+        <translation>Um unsignierte Apps installieren und starten zu können, rufen Sie bitte das Sicherheits-Center auf, um die Einstellungen dementsprechend ändern zu können.</translation>
     </message>
     <message>
         <source>You have entered developer mode</source>
@@ -1695,11 +1695,11 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Disabling protection unlocks system directories，This action carries a high risk of system damage.</source>
-        <translation type="unfinished"/>
+        <translation>Ein Aufheben des Schutzes entsperrt die System-Verzeichnisse, das birgt ein hohes Risiko für Systemschäden.</translation>
     </message>
     <message>
         <source>Enable protection to lock system directories and ensure optimal stability.</source>
-        <translation type="unfinished"/>
+        <translation>Schutz einrichten, um Systemverzeichnisse zu sperren und hohe Stabilität zu gewährleisten.</translation>
     </message>
 </context>
 <context>
@@ -2042,7 +2042,18 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>App icons are always grouped on the taskbar in Fashion Mode.</source>
-        <translation type="unfinished"/>
+        <translation>App-Symbole sind im Design-Modus immer in Gruppen im Dock angeordnet.</translation>
+    </message>
+    <message>
+        <source>Fashion Mode</source>
+        <translation>Design-Modus</translation>
+    </message>
+</context>
+<context>
+    <name>DomainPasswordErrorDialog</name>
+    <message>
+        <source>Confirm</source>
+        <translation>Bestätigen</translation>
     </message>
 </context>
 <context>
@@ -2165,20 +2176,28 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
         <source>Decrease screen brightness on power saver</source>
         <translation>Bildschirmhelligkeit beim Energiesparen verringern</translation>
     </message>
+    <message>
+        <source>Device idle power saving</source>
+        <translation>Energiesparen im Leerlauf</translation>
+    </message>
+    <message>
+        <source>Reduce power consumption of some idle USB, PCIe, and SATA storage devices when running on battery to extend battery life. May affect device responsiveness or stability.</source>
+        <translation type="unfinished"/>
+    </message>
 </context>
 <context>
     <name>GroupObject</name>
     <message>
         <source>System</source>
-        <translation type="unfinished"/>
+        <translation>System</translation>
     </message>
     <message>
         <source>Common settings</source>
-        <translation type="unfinished"/>
+        <translation>Allgemeine Einstellungen</translation>
     </message>
     <message>
         <source>Bluetooth and Devices</source>
-        <translation type="unfinished"/>
+        <translation>Bluetooth und Geräte</translation>
     </message>
 </context>
 <context>
@@ -3292,7 +3311,7 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>The name cannot exceed 128 characters.</source>
-        <translation type="unfinished"/>
+        <translation>Der Name darf nicht mehr als 128 Zeichen haben.</translation>
     </message>
     <message>
         <source>Change custom shortcut</source>
@@ -3316,15 +3335,15 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Failed to start shortcut capture. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Tastenkürzel-Erfassung fehlgeschlagen. Bitte erneut probieren.</translation>
     </message>
     <message>
         <source>Shortcut input timed out. Try again.</source>
-        <translation type="unfinished"/>
+        <translation>Tastenkürzeleingabephase abgelaufen. Bitte erneut versuchen</translation>
     </message>
     <message>
         <source>Invalid keyboard shortcut. Set a new one.</source>
-        <translation type="unfinished"/>
+        <translation>Ungültiges Tastenkürzel. Wählen Sie ein anderes.</translation>
     </message>
     <message>
         <source>Failed to save the shortcut. Please try again.</source>
@@ -3383,15 +3402,15 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Failed to start shortcut capture. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Tastenkürzel-Erfassung fehlgeschlagen. Bitte erneut probieren.</translation>
     </message>
     <message>
         <source>Shortcut input timed out. Try again.</source>
-        <translation type="unfinished"/>
+        <translation>Tastenkürzeleingabephase abgelaufen. Bitte erneut versuchen</translation>
     </message>
     <message>
         <source>Invalid keyboard shortcut. Set a new one.</source>
-        <translation type="unfinished"/>
+        <translation>Ungültiges Tastenkürzel. Wählen Sie ein anderes.</translation>
     </message>
     <message>
         <source>Failed to save the shortcut. Please try again.</source>
@@ -3603,43 +3622,43 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>About This PC</source>
-        <translation type="unfinished"/>
+        <translation>Über diesen PC</translation>
     </message>
     <message>
         <source>System version, device information</source>
-        <translation type="unfinished"/>
+        <translation>Systemversion, Geräteinformationen</translation>
     </message>
     <message>
         <source>Open Source Software Notice</source>
-        <translation type="unfinished"/>
+        <translation>Hinweis zu Open-Source-Software</translation>
     </message>
     <message>
         <source>View the notice of open source software</source>
-        <translation type="unfinished"/>
+        <translation>Hinweise zu Open Source Software ansehen</translation>
     </message>
     <message>
         <source>User Experience Program</source>
-        <translation type="unfinished"/>
+        <translation>Benutzererfahrungsprogramm</translation>
     </message>
     <message>
         <source>Join the user experience program to help improve the product</source>
-        <translation type="unfinished"/>
+        <translation>Hilf uns das Produkt zu verbessern, indem Du dem Nutzererfahrungsprogramm beitrittst</translation>
     </message>
     <message>
         <source>End User License Agreement</source>
-        <translation type="unfinished"/>
+        <translation>Endbenutzer-Lizenzvertrag</translation>
     </message>
     <message>
         <source>View the end  user license agreement</source>
-        <translation type="unfinished"/>
+        <translation>Endbenutzer-Lizenzvertrag einsehen</translation>
     </message>
     <message>
         <source>Privacy Policy</source>
-        <translation type="unfinished"/>
+        <translation>Datenschutzerklärung</translation>
     </message>
     <message>
         <source>View information about privacy policy</source>
-        <translation type="unfinished"/>
+        <translation>Datenschutzerklärung einsehen</translation>
     </message>
 </context>
 <context>
@@ -3686,6 +3705,10 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     <message>
         <source>Use 24-hour format</source>
         <translation>24-Stunden-Uhr benutzen</translation>
+    </message>
+    <message>
+        <source>Show seconds in the dock clock</source>
+        <translation>Sekunden in der Dock-Uhr anzeigen</translation>
     </message>
     <message>
         <source>system time zone</source>
@@ -3765,7 +3788,7 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Set up here when connecting the touch screen</source>
-        <translation type="unfinished"/>
+        <translation>Hier einstellen, wenn Sie den Touch-Screen verbinden</translation>
     </message>
 </context>
 <context>
@@ -3804,7 +3827,7 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Edge Touch Gestures</source>
-        <translation type="unfinished"/>
+        <translation>Touch-Ecken-Gesten</translation>
     </message>
     <message>
         <source>Three-finger gestures</source>
@@ -4323,7 +4346,7 @@ Sign in to %1 ID to get personalized features and services of Browser, App Store
     </message>
     <message>
         <source>Please confirm the shortcut conflict again.</source>
-        <translation type="unfinished"/>
+        <translation>Bitte bestätigen sie den Tastenkürzel-Konflikt erneut.</translation>
     </message>
 </context>
 <context>

@@ -279,10 +279,12 @@ DccObject {
                 implicitWidth: fm.advanceWidth(text) + fm.averageCharacterWidth * 2
                 implicitHeight: 30
                 text: qsTr("add")
+                enabled: dialogLoader.selectionAllowed
                 LangsChooserDialog {
                     id: dialogLoader
                     viewModel: dccData.langSearchModel()
-                    selectionAllowed: languageList.canManage
+                    // 添加语言仅受策略管控, 与切换状态(langState)无关
+                    selectionAllowed: languageList.visibleToApp && languageList.enabledToApp
                                       && otherLanguagesTitle.visibleToApp && otherLanguagesTitle.enabledToApp
                                       && addLanguage.visibleToApp && addLanguage.enabledToApp
                     onSelectedLang: function (lang) {
@@ -486,6 +488,7 @@ DccObject {
                 RegionFormatDialog {
                     id: regionDialog
                     currentIndex: dccData.currentLanguageAndRegionIndex()
+                    currentLangKey: dccData.langRegion
                     viewModel: dccData.langRegionSearchModel()
                     onSelectedRegion: function (locale, lang) {
                         dccData.setCurrentLocaleAndLangRegion(locale, lang)

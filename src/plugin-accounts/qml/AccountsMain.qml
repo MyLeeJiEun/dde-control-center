@@ -149,9 +149,30 @@ DccObject {
                                    Layout.fillWidth: true
                                    Layout.alignment: Qt.AlignVCenter
                                    spacing: 0
-                                   DccLabel {
+                                   RowLayout {
+                                       id: nameRow
                                        Layout.fillWidth: true
-                                       text: model.display
+                                       spacing: 4
+
+                                       DccLabel {
+                                           Layout.maximumWidth: Math.max(0, nameRow.width
+                                                                         - (remoteIcon.visible ? remoteIcon.implicitWidth + nameRow.spacing : 0))
+                                           text: model.display
+                                           elide: Text.ElideRight
+                                       }
+
+                                       D.DciIcon {
+                                           id: remoteIcon
+                                           visible: dccData.remoteUserIds.includes(model.userId)
+                                           name: "dcc_remote_login"
+                                           sourceSize: Qt.size(16, 16)
+                                           fallbackToQIcon: true
+                                           theme: menuItemDelegate.D.ColorSelector.controlTheme
+                                       }
+
+                                       Item {
+                                           Layout.fillWidth: true
+                                       }
                                    }
                                    DccLabel {
                                        Layout.fillWidth: true
@@ -167,12 +188,12 @@ DccObject {
                                    Layout.alignment: Qt.AlignRight | Qt.AlignVCenter
                                    Layout.topMargin: 5
                                    Layout.bottomMargin: 5
-                                   contentItem: D.IconLabel {
-                                       icon.name: "arrow_ordinary_right"
-                                       icon.palette: D.DTK.makeIconPalette(control.palette)
-                                       icon.mode: control.D.ColorSelector.controlState
-                                       icon.theme: control.D.ColorSelector.controlTheme
-                                   }
+                                   contentItem: D.DciIcon {
+                                        palette: D.DTK.makeIconPalette(control.palette)
+                                        mode: control.D.ColorSelector.controlState
+                                        theme: control.D.ColorSelector.controlTheme
+                                        name: "arrow_ordinary_right"
+                                    }
                                }
                            }
                        }

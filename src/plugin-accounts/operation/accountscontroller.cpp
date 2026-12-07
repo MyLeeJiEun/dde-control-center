@@ -50,6 +50,7 @@ AccountsController::AccountsController(QObject *parent)
     
     m_model = new UserModel(this);
     m_worker = new AccountsWorker(m_model, this);
+    connect(m_worker, &AccountsWorker::remoteUserIdsChanged, this, &AccountsController::remoteUserIdsChanged);
 
     connect(m_model, &UserModel::domainUserModifyPasswordEnableChanged,
             this, &AccountsController::domainUserModifyPasswordEnableChanged);
@@ -69,6 +70,7 @@ AccountsController::AccountsController(QObject *parent)
 
     connect(m_model, &UserModel::avatarChanged, this, &AccountsController::avatarChanged);
     connect(m_model, &UserModel::autoLoginChanged, this, &AccountsController::autoLoginChanged);
+    connect(m_model, &UserModel::loginSettingsEnabledChanged, this, &AccountsController::loginSettingsEnabledChanged);
     connect(m_model, &UserModel::quickLoginChanged, this, &AccountsController::quickLoginChanged);
     connect(m_model, &UserModel::nopasswdLoginChanged, this, &AccountsController::nopasswdLoginChanged);
     connect(m_model, &UserModel::groupsChanged, this, [this](const QString &userId, const QStringList &groups) {
@@ -321,6 +323,11 @@ bool AccountsController::isDeleteAble(const QString &id) const
 bool AccountsController::isAutoLoginVisable() const
 {
     return m_model->isAutoLoginVisable();
+}
+
+bool AccountsController::loginSettingsEnabled() const
+{
+    return m_model->isLoginSettingsEnabled();
 }
 
 bool AccountsController::isQuickLoginVisible() const
@@ -971,6 +978,11 @@ QStringList AccountsController::userIdList() const
 QStringList AccountsController::onlineUserList() const
 {
     return m_model->getOnlineUsers();
+}
+
+QStringList AccountsController::remoteUserIds() const
+{
+    return m_worker->remoteUserIds();
 }
 
 QString AccountsController::currentUserId() const

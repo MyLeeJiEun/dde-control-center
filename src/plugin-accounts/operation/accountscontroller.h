@@ -22,7 +22,9 @@ class AccountsController : public QObject
     Q_PROPERTY(QString currentUserName READ currentUserName NOTIFY currentUserNameChanged FINAL)
     Q_PROPERTY(QStringList userIdList READ userIdList NOTIFY userIdListChanged FINAL)
     Q_PROPERTY(QStringList onlineUserList READ onlineUserList NOTIFY onlineUserListChanged FINAL)
+    Q_PROPERTY(QStringList remoteUserIds READ remoteUserIds NOTIFY remoteUserIdsChanged FINAL)
     Q_PROPERTY(bool isQuickLoginVisible READ isQuickLoginVisible NOTIFY quickLoginVisibleChanged FINAL)
+    Q_PROPERTY(bool loginSettingsEnabled READ loginSettingsEnabled NOTIFY loginSettingsEnabledChanged FINAL)
     Q_PROPERTY(bool domainUserModifyPasswordEnable READ domainUserModifyPasswordEnable NOTIFY domainUserModifyPasswordEnableChanged FINAL)
     Q_PROPERTY(bool hideUserlistForNonadmin READ hideUserlistForNonadmin NOTIFY hideUserlistForNonadminChanged FINAL)
 public:
@@ -32,6 +34,7 @@ public:
     QString currentUserName() const;
     QStringList userIdList() const;
     QStringList onlineUserList() const;
+    QStringList remoteUserIds() const;
 
 public slots:
     QString currentUserId() const;
@@ -51,6 +54,7 @@ public slots:
     bool isDeleteAble(const QString &id) const;
 
     bool isAutoLoginVisable() const;
+    bool loginSettingsEnabled() const;
     bool autoLogin(const QString &id) const;
     void setAutoLogin(const QString &id, const bool enable);
     QString getOtherUserAutoLogin() const;
@@ -113,11 +117,13 @@ signals:
     void userIdListChanged();
     void userRemoved(const QString &userId);
     void onlineUserListChanged();
+    void remoteUserIdsChanged();
     void avatarChanged(const QString &userId, const QString &avatar);
     void customAvatarListChanged(const QString &userId);
     void userTypeChanged(const QString &userId, const int userType);
     void fullnameChanged(const QString &userId, const QString &fullname);
     void autoLoginChanged(const QString &userId, bool enable);
+    void loginSettingsEnabledChanged();
     void quickLoginChanged(const QString &userId, bool enable);
     void nopasswdLoginChanged(const QString &userId, bool enable);
     void passwordAgeChanged(const QString &userId, const int age);

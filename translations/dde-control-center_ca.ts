@@ -2060,6 +2060,17 @@ Inicieu la sessió a l&apos;ID d&apos;%1 per obtenir funcions i serveis personal
         <source>App icons are always grouped on the taskbar in Fashion Mode.</source>
         <translation>Les icones de les aplicacions sempre s&apos;agrupen a la barra de tasques en el mode Moda.</translation>
     </message>
+    <message>
+        <source>Fashion Mode</source>
+        <translation>Mode de moda</translation>
+    </message>
+</context>
+<context>
+    <name>DomainPasswordErrorDialog</name>
+    <message>
+        <source>Confirm</source>
+        <translation>Confirmeu-ho</translation>
+    </message>
 </context>
 <context>
     <name>FileAndFolder</name>
@@ -2180,6 +2191,14 @@ Inicieu la sessió a l&apos;ID d&apos;%1 per obtenir funcions i serveis personal
     <message>
         <source>Decrease screen brightness on power saver</source>
         <translation>Disminueix la brillantor de la pantalla amb l&apos;estalvi d&apos;energia.</translation>
+    </message>
+    <message>
+        <source>Device idle power saving</source>
+        <translation>Estalvi d&apos;energia del dispositiu inactiu</translation>
+    </message>
+    <message>
+        <source>Reduce power consumption of some idle USB, PCIe, and SATA storage devices when running on battery to extend battery life. May affect device responsiveness or stability.</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 <context>
@@ -3702,6 +3721,10 @@ Inicieu la sessió a l&apos;ID d&apos;%1 per obtenir funcions i serveis personal
     <message>
         <source>Use 24-hour format</source>
         <translation>Usa el format de 24 hores</translation>
+    </message>
+    <message>
+        <source>Show seconds in the dock clock</source>
+        <translation>Mostra els segons al rellotge de l&apos;acoblador.</translation>
     </message>
     <message>
         <source>system time zone</source>
